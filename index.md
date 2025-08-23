@@ -11,3 +11,7 @@
 ``` javascript
 let myVar = 33356;
 ```
+
+- [x] Turn on GitHub Pages
+- [X] Outline my portfolio
+- [ ] Introduce myself to the world
